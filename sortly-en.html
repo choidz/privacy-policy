@@ -18,10 +18,10 @@
 
         <h1>Privacy Policy</h1>
         <p class="app-name">Sortly - Smart File Organizer</p>
-        <p class="update-date">Effective and last updated: December 27, 2026</p>
+        <p class="update-date">Effective and last updated: December 28, 2026</p>
 
         <div class="highlight">
-            <strong>At a glance:</strong> File organization and local analysis normally take place on your PC. Network transmissions occur as needed for Microsoft Store subscription checks, update checks, optional Cloud AI, inquiries you send and optional purchase error reports. The app can also share screen and button counts. In 2.5.10, this happens only if you turn sharing on. In versions after 2.5.10, sharing is on by default and begins only after you respond to a startup notice. You can turn it off at any time.
+            <strong>At a glance:</strong> File organization and local analysis normally take place on your PC. Network transmissions occur as needed for Microsoft Store subscription checks, update checks, optional Cloud AI, inquiries you send and optional purchase error reports. The app can also share screen and button counts, and counts of Store checkout results. In 2.5.10, this happens only if you turn sharing on. In versions after 2.5.10, sharing is on by default and begins only after you respond to a startup notice. You can turn it off at any time.
         </div>
 
         <h2>1. Operator and Scope</h2>
@@ -60,7 +60,8 @@
         <ul>
             <li>While the Sortly window is active, the app counts how often you open each screen and press each button. It excludes automatic organizing in the system tray.</li>
             <li>The app groups and sends the app version, predefined screen and button labels, and their counts. The statistics exclude file names, paths, file contents, text you enter, names, email addresses, other contact details, and account, installation or session identifiers.</li>
-            <li>Sortly's Cloudflare Workers use your IP address only to limit requests and exclude it from the statistics. Cloudflare D1 stores only totals by date received (UTC), app version, screen and button for 90 days.</li>
+            <li><strong>Versions after 2.5.11:</strong> After you respond to the updated notice, the app also sends how many Microsoft Store checkouts were completed, canceled, timed out or failed. The product, amount, payment method and error details are not included.</li>
+            <li>Sortly's Cloudflare Workers use your IP address only to limit requests and exclude it from the statistics. Cloudflare D1 stores only totals by date received (UTC), app version, screen, button and checkout result for 90 days.</li>
             <li>You can turn sharing off at any time. This stops counting and discards unsent counts. Totals already received cannot be separated by person and remain subject to the retention period above. Your choice does not affect access to any features.</li>
         </ul>
         <h3>Records from older versions</h3>
@@ -99,7 +100,7 @@
                 <tbody>
                     <tr><td>Microsoft</td><td>Store installation, updates, payments, subscriptions, and license processing</td><td>Countries and periods disclosed by Microsoft. Microsoft acts independently for information it processes under its own privacy statement.</td></tr>
                     <tr><td>Supabase, Inc.</td><td>Historical subscription, analytics and inquiry records from the previous service</td><td>United States and the selected project region or subprocessor locations. Subscription records follow Section 4; older records follow the policy in effect when collected and deletion requests.</td></tr>
-                    <tr><td>Cloudflare, Inc.</td><td>Verify purchases, relay optional AI requests, inquiries and purchase error reports, aggregate screen and button counts when sharing is on, and provide network security</td><td>United States and global network locations. Request bodies are not stored separately. D1 stores the daily totals in Section 3 for 90 days. Network and security logs follow Cloudflare's policies.</td></tr>
+                    <tr><td>Cloudflare, Inc.</td><td>Verify purchases, relay optional AI requests, inquiries and purchase error reports, aggregate screen, button and checkout result counts when sharing is on, and provide network security</td><td>United States and global network locations. Request bodies are not stored separately. D1 stores the daily totals in Section 3 for 90 days. Network and security logs follow Cloudflare's policies.</td></tr>
                     <tr><td>Slack Technologies</td><td>Store the text, attachments, and reply email of inquiries you explicitly send, plus optional purchase error reports and service alerts, in a private support channel</td><td>Slack processing locations and workspace retention settings apply.</td></tr>
                     <tr><td>OpenAI, L.L.C.</td><td>Optional AI classification and rule interpretation</td><td>United States and other OpenAI processing locations. Default abuse-monitoring logs may be retained for up to 30 days.</td></tr>
                     <tr><td>GitHub, Inc.</td><td>Host the Store-build update manifest, check and download updates for non-Store builds, and host public web pages including this policy</td><td>United States and GitHub infrastructure locations. Access logs follow GitHub's policies.</td></tr>
