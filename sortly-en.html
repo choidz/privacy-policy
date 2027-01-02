@@ -18,7 +18,7 @@
 
         <h1>Privacy Policy</h1>
         <p class="app-name">Sortly - Smart File Organizer</p>
-        <p class="update-date">Effective and last updated: January 1, 2027</p>
+        <p class="update-date">Effective and last updated: January 3, 2027</p>
 
         <div class="highlight">
             <strong>At a glance:</strong> File organization and local analysis normally take place on your PC. Network transmissions occur as needed for Microsoft Store subscription checks, update checks, optional Cloud AI, inquiries you send and optional purchase error reports. The app can also share screen and button counts, and counts of Store checkout results. In 2.5.10, this happens only if you turn sharing on. In versions after 2.5.10, sharing is on by default and begins only after you respond to a startup notice. You can turn it off at any time.
@@ -72,6 +72,8 @@
         <ul>
             <li><strong>Information:</strong> app-specific random publisher user ID, app version, Microsoft Store proof keys, Microsoft-verified Store subscription, product and SKU identifiers, purchase market, active/renewal/trial status, and start, expiration, cancellation, and last-modified timestamps</li>
             <li><strong>Not collected:</strong> Microsoft account email, user name, card number, or billing address</li>
+            <li><strong>Automatic check:</strong> in versions after 2.5.12, if a PC with a paid plan can no longer find the purchase, the app checks once more, using the same information as restoring a purchase, to see whether it was refunded or has ended. If no active purchase is confirmed, the app switches to the free plan.</li>
+            <li><strong>Monthly-to-annual switch records:</strong> Cloudflare D1 stores the publisher user ID, subscription identifiers, expiration dates, days carried over, and processing status and times so remaining days are not added twice. These records have no automatic deletion date. Other purchase-check results are not stored.</li>
             <li><strong>Retention of earlier subscription records:</strong> up to five years from the latest renewal or modification for subscription support and dispute handling, after which records are automatically deleted. Records subject to a separate statutory duty may be isolated for the required period.</li>
         </ul>
 
@@ -100,7 +102,7 @@
                 <tbody>
                     <tr><td>Microsoft</td><td>Store installation, updates, payments, subscriptions, and license processing</td><td>Countries and periods disclosed by Microsoft. Microsoft acts independently for information it processes under its own privacy statement.</td></tr>
                     <tr><td>Supabase, Inc.</td><td>Historical subscription, analytics and inquiry records from the previous service</td><td>United States and the selected project region or subprocessor locations. Subscription records follow Section 4; older records follow the policy in effect when collected and deletion requests.</td></tr>
-                    <tr><td>Cloudflare, Inc.</td><td>Verify purchases, relay optional AI requests, inquiries and purchase error reports, aggregate screen, button and checkout result counts when sharing is on, and provide network security</td><td>United States and global network locations. Request bodies are not stored separately. D1 stores the daily totals in Section 3 for 90 days. Network and security logs follow Cloudflare's policies.</td></tr>
+                    <tr><td>Cloudflare, Inc.</td><td>Verify purchases, relay optional AI requests, inquiries and purchase error reports, aggregate screen, button and checkout result counts when sharing is on, and provide network security</td><td>United States and global network locations. Request bodies are not stored separately. D1 stores the daily totals in Section 3 for 90 days and the annual switch records in Section 4 with no set deletion date. Network and security logs follow Cloudflare's policies.</td></tr>
                     <tr><td>Slack Technologies</td><td>Store the text, attachments, and reply email of inquiries you explicitly send, plus optional purchase error reports, checkout result alerts when sharing is on (result type, count and app version), and service alerts, in a private support channel</td><td>Slack processing locations and workspace retention settings apply.</td></tr>
                     <tr><td>OpenAI, L.L.C.</td><td>Optional AI classification and rule interpretation</td><td>United States and other OpenAI processing locations. Default abuse-monitoring logs may be retained for up to 30 days.</td></tr>
                     <tr><td>GitHub, Inc.</td><td>Host the Store-build update manifest, check and download updates for non-Store builds, and host public web pages including this policy</td><td>United States and GitHub infrastructure locations. Access logs follow GitHub's policies.</td></tr>
